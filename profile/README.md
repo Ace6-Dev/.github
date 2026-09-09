@@ -2,6 +2,7 @@
 
 - LineageOS
 - InfinityX
+- EvolutionX
 
 Maintainer: [@NullCode1337](https://github.com/NullCode1337)
 
