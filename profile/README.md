@@ -1,7 +1,7 @@
 # Custom ROM Development For OnePlus Ace 6 (ktm)
 
-- LineageOS OFFICIAL (still work in progress)
-- InfinityX OFFICIAL
+- [LineageOS OFFICIAL](https://wiki.lineageos.org/devices/ktm/)
+- [InfinityX OFFICIAL](https://projectinfinity-x.com/downloads/ktm)
 - EvolutionX OFFICIAL (still work in progress)
 
 Maintainer: [@NullCode1337](https://github.com/NullCode1337)
